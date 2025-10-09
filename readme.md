@@ -44,8 +44,8 @@ To ensure model stability and performance, the data underwent the following prep
 
 1.  **Image Normalization**: All images were resized to `224x224` pixels to match the input dimensions of the ResNet50 model. Pixel values were scaled from the `[0, 255]` range to the `[0.0, 1.0]` range by dividing by `255.0`.
 2.  **Label Normalization**: The `(x, y)` keypoint coordinates were normalized to be proportional to the image dimensions. This makes the model's predictions scale-invariant.
-    - $x_{norm} = x_{pixel} / \text{image\_width}$
-    - $y_{norm} = y_{pixel} / \text{image\_height}$
+    - $x_{norm} = x_{pixel} / \text{image-width}$
+    - $y_{norm} = y_{pixel} / \text{image-height}$
 
 ### Model Architecture
 The network architecture is designed for robust feature detection at multiple scales, which is crucial for accurate keypoint localization.
